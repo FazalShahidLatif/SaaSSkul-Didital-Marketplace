@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
 
           <div className="prose prose-invert prose-lg text-muted space-y-8">
             <h2 className="text-2xl font-bold text-white mt-12">1. Data Collection</h2>
-            <p>At SaaSSkul, we collect minimal data required to provide our services. This includes email addresses for account creation, payment information processed securely by our third-party provider, and usage data to improve our products.</p>
+            <p>At SaaSSkul-Didital Marketplace, we collect minimal data required to provide our services. This includes email addresses for account creation, payment information processed securely by our third-party provider, and usage data to improve our products.</p>
 
             <h2 className="text-2xl font-bold text-white mt-12">2. How We Use Your Data</h2>
             <p>Your data is used specifically for:
@@ -25,7 +25,7 @@ export default function PrivacyPolicy() {
             </p>
 
             <h2 className="text-2xl font-bold text-white mt-12">3. GDPR Rights</h2>
-            <p>Under the GDPR, you have the right to access, rectify, or erase your personal data. You may also object to processing or request data portability. To exercise these rights, please contact our data protection officer at support@saasskul.shop.</p>
+            <p>Under the GDPR, you have the right to access, rectify, or erase your personal data. You may also object to processing or request data portability. To exercise these rights, please contact our data protection officer at support@SaaSSkul-Didital Marketplace.shop.</p>
 
             <h2 className="text-2xl font-bold text-white mt-12">4. Data Security</h2>
             <p>We implement strict technical and organizational measures to protect your data. All sensitive communications are encrypted using SSL, and our databases are hosted on secure infrastructure provided by Supabase.</p>

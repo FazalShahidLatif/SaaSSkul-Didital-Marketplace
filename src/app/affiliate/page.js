@@ -17,9 +17,9 @@ export default function AffiliateProgram() {
       <main className="pt-40 pb-24">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-24">
-            <span className="text-primary font-bold uppercase text-xs tracking-widest block mb-4">Partner with SaaSSkul</span>
+            <span className="text-primary font-bold uppercase text-xs tracking-widest block mb-4">Partner with SaaSSkul-Didital Marketplace</span>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-8">Scale Your Earnings with <br /><span className="gradient-text">Our Affiliate Program</span></h1>
-            <p className="text-xl text-muted leading-relaxed">Join a community of thousands of creators and developers who are earning passive income by recommending SaaSSkul tools.</p>
+            <p className="text-xl text-muted leading-relaxed">Join a community of thousands of creators and developers who are earning passive income by recommending SaaSSkul-Didital Marketplace tools.</p>
             
             <div className="flex flex-col sm:row items-center justify-center gap-4 mt-12">
                <button className="btn btn-primary px-10 py-5 text-lg">Apply to Join</button>

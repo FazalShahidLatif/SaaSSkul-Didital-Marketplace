@@ -8,7 +8,7 @@ export default function BlogIndex() {
     {
       title: 'Top 10 SaaS Growth Hacks for 2026',
       slug: 'saas-growth-hacks-2026',
-      excerpt: 'Struggling to scale your MRR? These 10 battle-tested strategies from SaaSSkul experts will help you dominate the market.',
+      excerpt: 'Struggling to scale your MRR? These 10 battle-tested strategies from SaaSSkul-Didital Marketplace experts will help you dominate the market.',
       author: 'Elena K.',
       date: 'March 25, 2026',
       category: 'Growth'
@@ -38,7 +38,7 @@ export default function BlogIndex() {
       <main className="pt-40 pb-24">
         <div className="container mx-auto px-6">
           <div className="text-center mb-20">
-            <span className="text-primary font-bold uppercase text-xs tracking-widest block mb-4">SaaSSkul Knowledge Hub</span>
+            <span className="text-primary font-bold uppercase text-xs tracking-widest block mb-4">SaaSSkul-Didital Marketplace Knowledge Hub</span>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-8">Expert Insights for <br /><span className="gradient-text">Founders & Creators</span></h1>
             <p className="text-xl text-muted max-w-2xl mx-auto">Deep dives into SaaS development, SEO, design, and growth logic. Updated weekly by our technical staff.</p>
           </div>

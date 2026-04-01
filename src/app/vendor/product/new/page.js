@@ -65,7 +65,7 @@ export default function ProductSubmit() {
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 uppercase tracking-tighter italic">Submit for Certification</h1>
-            <p className="text-xl text-muted">Join the elite fleet of SaaSSkul vendors. High-quality products only.</p>
+            <p className="text-xl text-muted">Join the elite fleet of SaaSSkul-Didital Marketplace vendors. High-quality products only.</p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-8 glass-effect p-12 rounded-[3rem] border border-slate-800">

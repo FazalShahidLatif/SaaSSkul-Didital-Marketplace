@@ -18,8 +18,8 @@ export default function NotFound() {
           <h2 className="text-2xl font-bold text-white mb-6 uppercase tracking-widest italic">Signal Lost in Orbit</h2>
           
           <p className="text-lg text-muted mb-12 max-w-md mx-auto leading-relaxed">
-            "I've scanned the entire saasskul.shop sector, but the page you are looking for has vanished. My logic patterns suggest a typo or a broken transmission."
-            <br /><span className="text-primary mt-4 block font-bold">- SaaSSkul AI Agent</span>
+            "I've scanned the entire SaaSSkul-Didital Marketplace.shop sector, but the page you are looking for has vanished. My logic patterns suggest a typo or a broken transmission."
+            <br /><span className="text-primary mt-4 block font-bold">- SaaSSkul-Didital Marketplace AI Agent</span>
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

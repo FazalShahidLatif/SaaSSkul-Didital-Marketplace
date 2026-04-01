@@ -1,5 +1,5 @@
 /**
- * SaaSSkul Pricing Engine
+ * SaaSSkul-Didital Marketplace Pricing Engine
  * Default: 19.99
  * Qualified Vendor (5+ certifications):
  *   - Platform product: 4.99

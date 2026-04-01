@@ -14,7 +14,7 @@ export default function RefundPolicy() {
           </div>
           
           <p className="text-xl text-muted mb-12 leading-relaxed">
-            At SaaSSkul, we strive to provide high-quality digital products and tools. Because our products are digital and delivered via instant download or access, we have a specific refund policy in place.
+            At SaaSSkul-Didital Marketplace, we strive to provide high-quality digital products and tools. Because our products are digital and delivered via instant download or access, we have a specific refund policy in place.
           </p>
 
           <div className="prose prose-invert prose-lg text-muted space-y-12">
@@ -37,7 +37,7 @@ export default function RefundPolicy() {
 
             <section>
               <h2 className="text-3xl font-bold text-white mb-6">2. Requesting a Refund</h2>
-              <p>To request a refund under the exceptions listed above, please email <span className="text-primary">support@saasskul.shop</span> within 14 days of your purchase. Your request must include:</p>
+              <p>To request a refund under the exceptions listed above, please email <span className="text-primary">support@SaaSSkul-Didital Marketplace.shop</span> within 14 days of your purchase. Your request must include:</p>
               <ul className="list-disc pl-6 space-y-2 mt-4">
                 <li>Your Order ID</li>
                 <li>The email address used for purchase</li>

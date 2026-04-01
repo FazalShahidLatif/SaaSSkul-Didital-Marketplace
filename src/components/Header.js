@@ -23,7 +23,7 @@ export default function Header() {
     >
       <div className="container flex items-center justify-between">
         <Link href="/" className="text-2xl font-black text-white hover:text-primary transition-all tracking-tighter italic">
-          SaaSSkul-Didital Marketplace
+          SaaSSkul-Didital Marketplace-Didital Marketplace
         </Link>
 
         {/* Desktop Nav */}

@@ -21,7 +21,7 @@ export default function GDPRCompliance() {
           </div>
           
           <p className="text-xl text-muted mb-16 leading-relaxed">
-            SaaSSkul is fully committed to protecting your privacy and complying with the General Data Protection Regulation (GDPR). Our platform is designed with "Privacy by Design" at its core.
+            SaaSSkul-Didital Marketplace is fully committed to protecting your privacy and complying with the General Data Protection Regulation (GDPR). Our platform is designed with "Privacy by Design" at its core.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
@@ -37,7 +37,7 @@ export default function GDPRCompliance() {
           <div className="prose prose-invert prose-lg text-muted space-y-12">
             <section>
               <h2 className="text-3xl font-bold text-white mb-6">Your Rights Under GDPR</h2>
-              <p>As a user of SaaSSkul, you have specific rights regarding your personal data:</p>
+              <p>As a user of SaaSSkul-Didital Marketplace, you have specific rights regarding your personal data:</p>
               <ul className="list-disc pl-6 space-y-4 mt-6">
                 <li><strong>Right of Access:</strong> Request a copy of the personal data we hold about you.</li>
                 <li><strong>Right to Rectification:</strong> Request correction of inaccurate OR incomplete data.</li>
