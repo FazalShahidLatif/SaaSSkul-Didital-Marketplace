@@ -4,8 +4,8 @@ import { Inter } from 'next/font/google'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata = {
-  title: 'SaaSSkul-Didital Marketplace-Didital Marketplace - Master Digital Products & Tools',
-  description: 'The ultimate marketplace and learning hub for SaaS developers and digital creators. Buy, sell, and learn with SaaSSkul-Didital Marketplace-Didital Marketplace.',
+  title: 'SaaSSkul Digital Marketplace - Master Digital Products & Tools',
+  description: 'The ultimate marketplace and learning hub for SaaS developers and digital creators. Buy, sell, and learn with SaaSSkul Digital Marketplace.',
   keywords: 'SaaS, Digital Products, Ecommerce, AI Tools, Developer Resources',
   viewport: 'width=device-width, initial-scale=1',
   robots: 'index, follow',

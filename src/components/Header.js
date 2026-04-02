@@ -16,10 +16,9 @@ export default function Header() {
   }, []);
 
   return (
-    <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'glass-effect py-3 shadow-lg' : 'bg-transparent py-5'
-      }`}
+    <header
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'glass-effect py-3 shadow-lg' : 'bg-transparent py-5'
+        }`}
     >
       <div className="container flex items-center justify-between">
         <Link href="/" className="text-2xl font-black text-white hover:text-primary transition-all tracking-tighter italic">

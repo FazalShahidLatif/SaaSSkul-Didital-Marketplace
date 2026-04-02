@@ -1,4 +1,5 @@
-import { Star, User, ShieldCheck, Mail, Linkedin, Twitter } from 'lucide-react';
+'use client';
+import { Star, User, ShieldCheck, Mail, Link, X } from 'lucide-react';
 
 export function ReviewCard({ name, avatar, rating, review, date }) {
   return (
@@ -24,7 +25,7 @@ export function ReviewCard({ name, avatar, rating, review, date }) {
 
 export function ReviewSection() {
   const reviews = [
-    { name: "Sarah J.", rating: 5, review: "The SEO strategies I learned from SaaSSkul-Didital Marketplace-Didital Marketplace helped me triple my traffic in under 6 months. Absolute game changer!", date: "March 2026" },
+    { name: "Sarah J.", rating: 5, review: "The SEO strategies I learned from SaaSSkul Digital Marketplace helped me triple my traffic in under 6 months. Absolute game changer!", date: "March 2026" },
     { name: "Michael T.", rating: 5, review: "Incredible tools and even better support. The SaaS Starter Kit saved me dozens of development hours. Highly recommended.", date: "February 2026" },
     { name: "Aria G.", rating: 5, review: "The affiliate system is robust and clear. Payouts are on time, and the tracking is seamless. Great for partnerships.", date: "April 2026" },
   ];
@@ -73,8 +74,8 @@ export function StaffSection() {
                  </div>
               </div>
               <div className="flex items-center gap-3">
-                <a href="#" className="p-2 text-slate-800 hover:text-white transition-colors"><Linkedin size={16} /></a>
-                <a href="#" className="p-2 text-slate-800 hover:text-white transition-colors"><Twitter size={16} /></a>
+                <a href="#" className="p-2 text-slate-800 hover:text-white transition-colors"><Link size={16} /></a>
+                <a href="#" className="p-2 text-slate-800 hover:text-white transition-colors"><X size={16} /></a>
               </div>
             </div>
           ))}

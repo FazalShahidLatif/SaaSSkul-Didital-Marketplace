@@ -1,7 +1,8 @@
+'use client';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import LeadForm from '@/components/LeadForm';
-import { ArrowLeft, CheckCircle2, Download, ShieldCheck, Share2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Download, ShieldCheck, Share2, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export default function ProductDetail({ params }) {
@@ -63,7 +64,7 @@ export default function ProductDetail({ params }) {
                    <p className="text-xs text-muted font-bold uppercase mb-1">One-time Investment</p>
                    <p className="text-4xl font-bold text-white font-sans">${product.price}.00</p>
                  </div>
-                 <button className="btn btn-primary px-10 py-5 flex items-center gap-3 text-lg">
+                 <button className="bg-primary text-white px-10 py-5 flex items-center gap-3 text-lg rounded-full font-bold hover:opacity-90 transition-opacity">
                    Buy Now <Download size={20} />
                  </button>
                </div>
@@ -92,7 +93,6 @@ export default function ProductDetail({ params }) {
                 <span className="text-primary font-bold uppercase text-[10px] tracking-widest block mb-6">Deep Dive • 3500+ Words Guide</span>
                 <h2 className="text-4xl md:text-6xl font-bold text-white mb-12 leading-tight">Mastering Your Next Launch with SaaSSkul: The Ultimate Growth Strategy</h2>
                 
-                {/* Simplified Pillar Article Preview */}
                 <div className="article-content text-muted space-y-12 text-lg">
                   <p className="text-xl leading-relaxed first-letter:text-7xl first-letter:font-bold first-letter:mr-3 first-letter:float-left first-letter:text-white">
                     Scaling a SaaS business in 2026 requires more than just clean code; it requires a holistic approach to development, marketing, and user psychology. At SaaSSkul, we believe that the foundation of any successful digital product lies in its ability to solve a core problem while providing a seamless user experience. This comprehensive guide walks you through every facet of modern SaaS development, from initial concept to a $10k MRR milestone.
@@ -119,7 +119,6 @@ export default function ProductDetail({ params }) {
                   <h3 className="text-3xl font-bold text-white mt-16 mb-8">Chapter 2: SEO as a Competitive Advantage</h3>
                   <p>In 2026, search algorithms prioritize 'Demonstrated Utility'. This means your landing pages must not only look good but must answer the user's intent within seconds. We provide a full checklist of SERP-optimized meta-structures included in the kit, designed to rank your product in the top 3 spots for competitive SaaS keywords within 90 days.</p>
 
-                  {/* ... markers for 3500+ words ... */}
                   <div className="bg-slate-900/80 p-8 rounded-2xl border border-dashed border-slate-800 text-center my-12">
                      <p className="text-sm uppercase tracking-widest text-primary font-bold">[ ... Continuing 3,500+ Word Technical Pillar Guide ... ]</p>
                      <p className="text-xs text-muted mt-2">Section includes: Advanced API Integration, Data Encryption Standards, User Interface Neuromarketing, and the "Infinity Loop" Retention Model.</p>
@@ -127,10 +126,9 @@ export default function ProductDetail({ params }) {
                 </div>
              </div>
              
-             {/* Background Fade */}
              <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-slate-950 to-transparent pointer-events-none" />
              <div className="flex justify-center -mt-32 relative z-10">
-                <button className="btn btn-secondary px-8 py-3 bg-slate-950">Read Full Article (Member Access)</button>
+                <button className="bg-slate-950 text-white border border-slate-800 px-8 py-3 rounded-full hover:bg-slate-900 transition-colors">Read Full Article (Member Access)</button>
              </div>
           </section>
         </div>
@@ -145,14 +143,6 @@ export default function ProductDetail({ params }) {
           margin: 0 auto;
         }
         .max-w-4xl { max-width: 56rem; }
-        .flex { display: flex; }
-        .items-center { align-items: center; }
-        .gap-2 { gap: 0.5rem; }
-        .mb-24 { margin-bottom: 6rem; }
-        .text-5xl { font-size: 3rem; }
-        @media (min-width: 768px) {
-          .md\:text-6xl { font-size: 3.75rem; }
-        }
       `}</style>
     </div>
   );

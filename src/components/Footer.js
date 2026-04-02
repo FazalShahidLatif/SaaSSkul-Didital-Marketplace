@@ -1,3 +1,4 @@
+'use client';
 import Link from 'next/link';
 
 export default function Footer() {
@@ -10,7 +11,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-1 md:col-span-1">
             <Link href="/" className="text-2xl font-bold gradient-text mb-4 inline-block">
-              SaaSSkul-Didital Marketplace
+              SaaSSkul Digital Marketplace
             </Link>
             <p className="text-muted text-sm max-w-xs">
               Empowering the next generation of SaaS founders and digital creators with premium tools and knowledge.
@@ -53,14 +54,14 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-slate-900 pt-8 flex flex-col md:row items-center justify-between gap-4">
+        <div className="border-t border-slate-900 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted">
-            &copy; {currentYear} SaaSSkul-Didital Marketplace-Didital Marketplace. Proudly hosted on https://SaaSSkul-Didital Marketplace.shop. All rights reserved.
+            &copy; {currentYear} SaaSSkul Digital Marketplace. Proudly hosted on https://saasskul.shop. All rights reserved.
           </p>
           <div className="flex gap-6">
-            <a href="https://twitter.com/SaaSSkul-Didital Marketplace" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">Twitter</a>
-            <a href="https://linkedin.com/company/SaaSSkul-Didital Marketplace" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">LinkedIn</a>
-            <a href="https://discord.gg/SaaSSkul-Didital Marketplace" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">Discord</a>
+            <a href="https://twitter.com/saasskul" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">Twitter</a>
+            <a href="https://linkedin.com/company/saasskul" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">LinkedIn</a>
+            <a href="https://discord.gg/saasskul" target="_blank" rel="noopener noreferrer" className="text-muted hover:text-white transition-colors">Discord</a>
           </div>
         </div>
       </div>
